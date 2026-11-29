@@ -1,0 +1,16 @@
+class Dual(int):
+    def __len__(self):
+        return 100
+
+
+class Pair:
+    a = Num()
+    b = Num()
+
+
+p = Pair()
+p.a = 3.5
+p.b = Dual(42)
+print(p.a, p.b)
+p.a = 2 + 3j
+print(p.a + p.b)

@@ -1,0 +1,28 @@
+v = Vowel(a=1, u=2)
+print(v, v.answer, v.full)
+
+try:
+    v.answer = 100
+except AttributeError:
+    print("answer is read-only")
+
+try:
+    _ = v.e
+except AttributeError:
+    print("e is empty")
+
+try:
+    _ = v.b
+except AttributeError:
+    print("no read b")
+
+try:
+    v.b = 10
+except AttributeError:
+    print("no write b")
+
+v.full = True
+print(v.full)
+v.e = v.i = v.o = v.y = 0
+v.full = False
+print(v.full)

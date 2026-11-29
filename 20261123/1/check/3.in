@@ -1,0 +1,17 @@
+@objcount
+class Box:
+    def __init__(self, x, y=0):
+        self.x = x
+        self.y = y
+
+
+@objcount
+class Empty:
+    pass
+
+
+b1 = Box(1)
+b2 = Box(2, y=3)
+print(Box.counter, Empty.counter)
+b1 = None
+print(Box.counter, Empty.counter)

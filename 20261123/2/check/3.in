@@ -1,0 +1,11 @@
+class Box:
+    val = Num()
+
+
+b = Box()
+b.val = (10, 20, 30)
+print(b.val)
+b.val = {"x": 1, "y": 2}
+print(b.val)
+b.val = []
+print(b.val)

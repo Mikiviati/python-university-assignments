@@ -1,0 +1,15 @@
+@objcount
+class D:
+    def __init__(self, val):
+        self.val = val
+        print(f"init {self.val}")
+
+    def __del__(self):
+        print(f"del {self.val}")
+
+
+a = D(10)
+b = D(20)
+print(D.counter)
+del a
+print(D.counter)

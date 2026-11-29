@@ -1,0 +1,12 @@
+v = Vowel()
+print(repr(str(v)), v.full)
+
+try:
+    Vowel(z=1)
+except AttributeError:
+    print("bad init arg")
+
+v = Vowel(a=1, e=2, i=3, o=4, u=5, y=6)
+print(v.full)
+del v.o
+print(v, v.full)

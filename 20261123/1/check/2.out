@@ -1,0 +1,6 @@
+init 10
+init 20
+2
+del 10
+1
+del 20
